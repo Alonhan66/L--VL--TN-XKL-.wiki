@@ -382,7 +382,7 @@ td
 	border:.5pt solid black;
 	white-space:normal;}
 -->
-</style>
+THỐNG KÊ ĐÀO TẠO NGÀNH NGHỀ PHI NÔNG NGHIỆP TỪ NĂM 2018 - 2024 ****</style>
 </head>
 
 <body link=blue vlink=purple>
